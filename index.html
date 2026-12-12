@@ -1,0 +1,76 @@
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت کارها | Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="header">
+            <div>
+                <h1>مدیریت کارها</h1>
+                <p>کارهای امروزت رو مدیریت کن!</p>
+            </div>
+
+            <div class="date" id="currentDate">امروز</div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>کل وظایف</span>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>انجام شده</span>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>انجام نشده</span>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+        </section>
+
+        <section class="add-task-section">
+            <h2>افزودن وظیفه جدید</h2>
+
+            <form id="taskForm">
+                <input type="text" id="taskInput" placeholder="عنوان وظیفه را وارد کنید...">
+
+                <select id="priorityInput">
+                    <option value="low">اولویت کم</option>
+                    <option value="medium">اولویت متوسط</option>
+                    <option value="high">اولویت زیاد</option>
+                </select>
+
+                <button type="submit">افزودن وظیفه +</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <div class="tasks-header">
+                <h2>لیست وظایف</h2>
+
+                <select id="filterTasks">
+                    <option value="all">همه وظایف</option>
+                    <option value="completed">انجام شده</option>
+                    <option value="pending">انجام نشده</option>
+                </select>
+            </div>
+
+            <div id="tasksContainer">
+                <div class="empty-message">هنوز هیچ وظیفه‌ای ثبت نکردی!</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
