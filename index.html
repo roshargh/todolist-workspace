@@ -1,76 +1,189 @@
-<html lang="fa" dir="rtl">
+```html
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مدیریت کارها | Todo App</title>
+    <title>My Planer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <main class="container">
-        <header class="header">
-            <div>
-                <h1>مدیریت کارها</h1>
-                <p>کارهای امروزت رو مدیریت کن!</p>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>My Planer</h2>
+                <p>Plan • Organize • Achieve</p>
+            </div>
+            <ul class="dashboard menu">
+                <li><a href="">dashboard</a></li>
+                <li><a href="">calender</a></li>
+                <li><a href="">reminder</a></li>
+                <li><a href="">setting</a></li>
+            </ul>
+            <div class="sidebar-footer">"You're doing great"</div>
+        </nav>
+
+        <main class="dashboard">
+            <header class="header">
+                <div class="date">
+                    <p>Monday, Dec 15, 2025</p>
+                </div>
+                <div class="welcome">
+                    <h1>Good morning, Rosha!</h1>
+                    <p>A productive day awaits you</p>
+                </div>
+                <div class="header-action">
+                    <input type="search" placeholder="search tasks...">
+                    <button type="button">profile</button>
+                </div>
+            </header>
+
+            <section class="stat">
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p>5</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p>2</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Remaining</h3>
+                    <p>3</p>
+                </div>
+            </section>
+
+            <div class="main-content">
+                <section class="add-task-section">
+                    <h2>Add New Task</h2>
+                    <form id="add-task">
+                        <div class="form-group">
+                            <label for="task-title">Task Title</label>
+                            <input type="text" id="task-title" placeholder="Task Title...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="task-description">Description</label>
+                            <textarea id="task-description" placeholder="Add description (optionall)..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="task-date">Due Date</label>
+                            <input type="date" id="task-date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="task-priority">Priority</label>
+                            <select id="task-priority">
+                                <option value="low">low</option>
+                                <option value="medium">medium</option>
+                                <option value="hight">hight</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="category">Category</label>
+                            <select id="category">
+                                <option value="work">work</option>
+                                <option value="study">study</option>
+                                <option value="personal">personal</option>
+                            </select>
+                        </div>
+
+                        <button type="submit">Add Task</button>
+                    </form>
+                </section>
+
+                <section class="tasks-section">
+                    <div class="section-header">
+                        <h2>Today's Tasks</h2>
+                    </div>
+
+                    <div class="task-filter">
+                        <button type="button">All</button>
+                        <button type="button">Pending</button>
+                        <button type="button">In Progress</button>
+                        <button type="button">Completed</button>
+                    </div>
+
+                    <ul class="task-list">
+                        <li class="task-item">
+                            <input type="checkbox">
+                            <div class="task-info">
+                                <h3>Finish JavaScript project</h3>
+                                <p>Complete the todo list project with all features</p>
+                            </div>
+                            <span class="task-Priority">hight</span>
+                            <button type="button">delete</button>
+                        </li>
+
+                        <li class="task-item">
+                            <input type="checkbox">
+                            <div class="task-info">
+                                <h3>Study CSS Flexbox</h3>
+                                <p>Review examples and practice</p>
+                            </div>
+                            <span class="task-Priority">low</span>
+                            <button type="button">delete</button>
+                        </li>
+
+                        <li class="task-item">
+                            <input type="checkbox">
+                            <div class="task-info">
+                                <h3>Read programming chapter</h3>
+                                <p>Chapter 5: Data Structures</p>
+                            </div>
+                            <span class="task-priority">medium</span>
+                            <button type="button">delete</button>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="Completed-task">
+                    <div class="section-header">
+                        <h2>Completed Tasks</h2>
+                        <button type="button">Show All</button>
+                    </div>
+
+                    <ul class="Completed-task">
+                        <li class="Completed-item">
+                            <input type="checkbox" checked>
+                            <div class="task-info">
+                                <h3>Organize study notes</h3>
+                                <span>complated</span>
+                                <button type="button">delete</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <aside class="right-sidebar">
+                    <section class="Progress-card">
+                        <h3>Today's Progress</h3>
+                        <div class="Progress-circle">
+                            <p>40%</p>
+                        </div>
+                        <p>2 of 5 tasks completed</p>
+                    </section>
+
+                    <section class="reminder-card">
+                        <h2>reminder</h2>
+                        <p>"Finish JavaScript project"</p>
+                        <p>Is due in 2 hours!</p>
+                        <button type="button">View Task</button>
+                    </section>
+                </aside>
             </div>
 
-            <div class="date" id="currentDate">امروز</div>
-        </header>
-
-        <section class="stats">
-            <div class="stat-card">
-                <span>کل وظایف</span>
-                <h2 id="totalTasks">0</h2>
-            </div>
-
-            <div class="stat-card">
-                <span>انجام شده</span>
-                <h2 id="completedTasks">0</h2>
-            </div>
-
-            <div class="stat-card">
-                <span>انجام نشده</span>
-                <h2 id="pendingTasks">0</h2>
-            </div>
-        </section>
-
-        <section class="add-task-section">
-            <h2>افزودن وظیفه جدید</h2>
-
-            <form id="taskForm">
-                <input type="text" id="taskInput" placeholder="عنوان وظیفه را وارد کنید...">
-
-                <select id="priorityInput">
-                    <option value="low">اولویت کم</option>
-                    <option value="medium">اولویت متوسط</option>
-                    <option value="high">اولویت زیاد</option>
-                </select>
-
-                <button type="submit">افزودن وظیفه +</button>
-            </form>
-        </section>
-
-        <section class="tasks-section">
-            <div class="tasks-header">
-                <h2>لیست وظایف</h2>
-
-                <select id="filterTasks">
-                    <option value="all">همه وظایف</option>
-                    <option value="completed">انجام شده</option>
-                    <option value="pending">انجام نشده</option>
-                </select>
-            </div>
-
-            <div id="tasksContainer">
-                <div class="empty-message">هنوز هیچ وظیفه‌ای ثبت نکردی!</div>
-            </div>
-        </section>
-    </main>
+            <aside class="right-sidebar">
+            </aside>
+        </main>
+    </div>
 
     <script src="script.js"></script>
-
-
 </body>
 
 </html>
+```
