@@ -113,6 +113,8 @@ text-align: center;
 }
 .header-action{
 white-space: nowrap;
+display: flex;
+flex-direction: row-reverse;
 }
 
 
@@ -142,7 +144,7 @@ white-space: nowrap;
     color: #4A3137;
     border-radius: 10px;
     gap: 15px;
-    padding-left:10px;
+    
     flex-shrink: 0;
     
 }
@@ -157,8 +159,7 @@ white-space: nowrap;
     
 .stat-card h3{
     font-size: 12px;
-    margin-bottom:8px ;
-    margin-top: 8px;
+    margin: 6px 0px;
     
     
 }
@@ -176,7 +177,7 @@ white-space: nowrap;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-
+    gap: 15px;
 
     
 }
@@ -211,6 +212,7 @@ white-space: nowrap;
     width: 20%;
     align-items: center;
     gap: 5px;
+    margin-top: 25px;
 }
 .add-task-three{
     width: 20%;
@@ -222,7 +224,10 @@ white-space: nowrap;
 .add-task-section h2{
     font-size: 17px;
 }
-
+.task-list{
+    padding: 0;
+    margin: 8px 0px;
+}
 
 #task-title , #task-description{
     width: 100%;
@@ -259,7 +264,7 @@ white-space: nowrap;
     border-radius: 10px;
     border: 1px solid #4A3137;
     border-bottom: 1px solid #EEE5E0;
-    margin: 10px;
+    margin: 6px;
     text-align: left;
     display: flex;
     align-items: center;
@@ -312,20 +317,21 @@ white-space: nowrap;
 }
 .tasks-section p{
     font-size: 11px;
+    margin: 6px 0px;
 }
 .tasks-section h3{
     font-size: 13px;
 }
 
 
-.completed-task{
+section.Completed-task{
     background-color: #F9DD88;
     color: #4A3137;
     border-radius: 10px;
     padding: 10px;
     margin-top: 15px;
 }
-.completed-item{
+li.Completed-item{
  background-color: #ffedb6;
     color: #4A3137;
     border-radius: 10px;
@@ -366,6 +372,7 @@ align-items: last baseline;
 }
 .task-info h3{
     font-size: 13px;
+    margin: 6px 0px;
 
 }
 .task-info span{
@@ -383,7 +390,6 @@ align-items: last baseline;
     border: 1px solid #ffedb6;
     cursor: pointer;
 }
-
 
 
 
@@ -413,10 +419,7 @@ align-items: last baseline;
     grid-row: 2;
 }
 
-.Completed-task {
-    grid-column: 1;
-    grid-row: 3;
-}
+
 
 /* Right Side */
 
