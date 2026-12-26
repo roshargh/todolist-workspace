@@ -13,7 +13,7 @@
 body {
      margin: 0;  
     font-family: Arial, sans-serif;/*background-color: #f7f1eb3b;*/
-    background-color: #A4BEDD
+    background-color: #fdf4ce;
 }
 
 .app-container {
@@ -47,22 +47,27 @@ body {
 }
 .sidebar .menu li{
     display: block;
+    
 }
 .sidebar .menu a{
     text-decoration: none;
-    color: #F9DD88;
+    color:#fdf4ce;
+
 }
 .sidebar h2{
     text-align: center;
     font-size: large;
+    
 }
 .sidebar p{
     text-align: center;
     font-size: small;
+    
 }
 .sidebar-footer{
    margin-top: auto;
    text-align: center;
+   
 }
 
 .dashboard {
@@ -106,15 +111,17 @@ text-align: center;
 }
 .header-search{
     background-color: #ffedb6;
-    border-radius: 10px;
-   padding: 3px;
+    border-radius: 25px;
+    padding: 6px;
    display: flex;
    align-items: center;
+   border:1.5px solid #4A3137;
 }
 .header-action{
 white-space: nowrap;
 display: flex;
 flex-direction: row-reverse;
+gap: 8px
 }
 
 
@@ -269,7 +276,8 @@ flex-direction: row-reverse;
     text-align: left;
     display: flex;
     align-items: center;
-    gap: 8px;  
+    gap: 8px; 
+    padding: 0px 8px; 
 }
 .task-Priority , .btn-task-delete{
     margin-left: auto;
@@ -351,6 +359,7 @@ li.Completed-item{
     align-items: center;
     gap: 8px;  
     white-space:nowrap ; 
+    padding: 0px 8px;
 }
 
 .completed-item input[type="checkbox"]{
